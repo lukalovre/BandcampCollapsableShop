@@ -1,12 +1,14 @@
 // ==UserScript==
 // @name         Bandcamp Collapsable Shop
 // @namespace    https://github.com/lukalovre/BandcampCollapsableShop
-// @version      1.0
+// @version      1.1
 // @description  Bundles up all bandcamp purchase options under one collapsable
 // @author       Luka Lovre
 // @match        https://*.bandcamp.com/*
 // @grant       none
 // @license MIT
+// @downloadURL https://update.greasyfork.org/scripts/470653/Bandcamp%20Collapsable%20Shop.user.js
+// @updateURL https://update.greasyfork.org/scripts/470653/Bandcamp%20Collapsable%20Shop.meta.js
 // ==/UserScript==
 
 window.self === window.top && window.siteroot && "https://bandcamp.com" == window.siteroot && (function() {
@@ -17,6 +19,13 @@ window.self === window.top && window.siteroot && "https://bandcamp.com" == windo
     shopButton.style.height = '20px';
     shopButton.style.fontSize = '12px';
     shopButton.style.float = "right";
+
+    // Center the text horizontally and vertically
+    shopButton.style.display = 'flex';
+    shopButton.style.alignItems = 'center';
+    shopButton.style.justifyContent = 'center';
+    shopButton.style.padding = '0';
+    shopButton.style.boxSizing = 'border-box';
 
     // Default Bandcamp following button colors
     shopButton.style.background = '#619aa9';
